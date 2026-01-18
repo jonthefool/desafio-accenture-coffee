@@ -1,0 +1,17 @@
+{
+  "name": "desafio-accenture-coffee",
+  "version": "1.0.0",
+  "description": "Automação E2E Coffee Cart para Accenture",
+  "scripts": {
+    "test": "npx cypress run",
+    "cypress:open": "npx cypress open"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinitions": false,
+    "stepDefinitions": "cypress/support/step-definitions/"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "cypress-cucumber-preprocessor": "^4.3.1"
+  }
+}
